@@ -1,0 +1,1 @@
+# 无额外依赖：safetensors/torch 均为 WebUI 自带
